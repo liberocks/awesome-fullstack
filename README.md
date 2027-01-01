@@ -90,6 +90,7 @@ An awesome list that curates the best fullstack-development libraries, tools, tu
 ## Cloud Provider
 - [Fly.io](https://fly.io) Running full stack apps and databases close to your users
 - [Salad](https://salad.com/) The most affordable cloud for AI/ML inference at Scale
+- [Zipline](https://zipline.fast) Linux machines for GitHub Actions jobs, billed by the millisecond
 
 ## Miscellaneous
 - [Maxmind GeoIP](https://dev.maxmind.com/geoip) MaxMind’s GeoIP2 and GeoLite2 IP intelligence products and services are used to discover information about a specific IP address.
